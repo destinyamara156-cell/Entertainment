@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIV Entertainment</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b0712;color:#fff}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,7,18,.92);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:18px 7%;border-bottom:1px solid #30233e}
+  .logo{font-size:25px;font-weight:900;letter-spacing:3px}
+  nav a{color:#ddd;text-decoration:none;margin-left:25px;font-size:14px}
+  nav a:hover{color:#dca8ff}
+  .hero{min-height:78vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 20px;background:radial-gradient(circle at 50% 20%,#633a80 0,#21132d 35%,#0b0712 75%)}
+  .hero h1{font-size:clamp(55px,10vw,110px);margin:0;letter-spacing:8px}
+  .hero p{font-size:20px;color:#d8cbe0;max-width:650px;margin:20px auto 35px;line-height:1.6}
+  .btn{display:inline-block;background:#c985ff;color:#160b1e;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:800}
+  section{padding:75px 7%;max-width:1200px;margin:auto}
+  .eyebrow{color:#d99cff;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
+  h2{font-size:42px;margin:10px 0 35px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+  .card{background:linear-gradient(145deg,#1b1124,#110b18);border:1px solid #35243f;border-radius:24px;padding:28px;box-shadow:0 15px 35px #0004}
+  .card h3{font-size:27px;margin:5px 0 12px}
+  .count{display:inline-block;background:#2a1835;color:#e1b5ff;padding:7px 12px;border-radius:20px;font-size:12px;font-weight:bold;margin-bottom:18px}
+  .card p{color:#c9bdce;line-height:1.6}
+  .apply{background:linear-gradient(135deg,#251334,#120b18);border:1px solid #493158;border-radius:28px;padding:35px}
+  label{display:block;margin:15px 0 7px;color:#ddd;font-weight:bold}
+  input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px solid #493955;background:#0e0914;color:#fff}
+  textarea{min-height:110px;resize:vertical}
+  button{margin-top:22px;border:0;cursor:pointer}
+  footer{text-align:center;padding:45px 20px;color:#8f8297;border-top:1px solid #2b2032}
+  .note{font-size:13px;color:#8f8297;margin-top:12px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">MIV</div>
+  <div>
+    <a href="#groups">Groups</a>
+    <a href="#custom">Custom Idols</a>
+    <a href="#apply">Apply</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">Welcome to</div>
+    <h1>MIV</h1>
+    <p>MIV Entertainment is a roleplay entertainment company where you can create idols, join groups, claim face cards, and build your own idol story.</p>
+    <a class="btn" href="#apply">JOIN MIV</a>
+  </div>
+</header>
+
+<section id="groups">
+  <div class="eyebrow">Recruitment</div>
+  <h2>Current Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <span class="count">5 MEMBERS NEEDED</span>
+      <h3>VELUNE</h3>
+      <p>Our upcoming idol group is looking for five members. Positions and concept can be decided with the final lineup.</p>
+      <a class="btn" href="#apply">Apply for VELUNE</a>
+    </div>
+    <div class="card">
+      <span class="count">1 GIRL NEEDED</span>
+      <h3>CAMILLA</h3>
+      <p>CAMILLA is currently recruiting one female roleplay member. Bring your own character and preferred face claim.</p>
+      <a class="btn" href="#apply">Apply for CAMILLA</a>
+    </div>
+  </div>
+</section>
+
+<section id="custom">
+  <div class="eyebrow">Make your own</div>
+  <h2>Custom Idols</h2>
+  <div class="cards">
+    <div class="card"><h3>🎤 Create</h3><p>Build your own idol with a stage name, personality, background, concept, and career.</p></div>
+    <div class="card"><h3>🪪 Claim</h3><p>Choose an available face card for your character. Claims are first-come, first-served.</p></div>
+    <div class="card"><h3>✨ Debut</h3><p>Take part in collaborations, events, photoshoots, releases, and future MIV projects.</p></div>
+  </div>
+</section>
+
+<section id="apply">
+  <div class="eyebrow">Start your journey</div>
+  <h2>Application</h2>
+  <div class="apply">
+    <form onsubmit="event.preventDefault(); alert('Demo only! Your application was not sent anywhere.');">
+      <label>Stage Name</label>
+      <input placeholder="e.g. Yuna" required>
+      <label>Age</label>
+      <input type="number" placeholder="Age" required>
+      <label>Project</label>
+      <select><option>VELUNE</option><option>CAMILLA</option><option>Custom Idol</option></select>
+      <label>Face Claim</label>
+      <input placeholder="Who do you want to claim?">
+      <label>Position</label>
+      <input placeholder="Vocalist, dancer, rapper, etc.">
+      <label>Tell us about your character</label>
+      <textarea placeholder="Personality, concept, background..."></textarea>
+      <label>Why do you want to join MIV?</label>
+      <textarea placeholder="Your answer..."></textarea>
+      <button class="btn" type="submit">SUBMIT APPLICATION</button>
+      <div class="note">Demo website — this button does not send or upload anything.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <strong>MIV ENTERTAINMENT</strong><br>
+  Your stage. Your story. Your debut.
+</footer>
+</body>
+</html>
